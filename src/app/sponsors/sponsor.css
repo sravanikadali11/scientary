@@ -1,0 +1,106 @@
+
+.sponsors-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  margin-top: 20px;
+  margin-left: 300px;
+}
+
+.add-btn {
+  background-color: #4cafef;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.sponsor-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.sponsor-form input,
+.sponsor-form select,
+.sponsor-form button {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+.sponsor-form button {
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.sponsors-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sponsors-table th,
+.sponsors-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.sponsors-table th {
+  background-color: #f4f4f4;
+}
+
+
+
+
+/* form styling */
+.sponsor-form {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sponsor-form input,
+.sponsor-form select {
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.sponsor-form input:focus,
+.sponsor-form select:focus {
+  border-color: #0070f3;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 112, 243, 0.5);
+}
+
+.sponsor-form input[type="file"] {
+  padding: 5px 0;
+}
+
+.sponsor-form button {
+  padding: 12px;
+  background-color: #0070f3;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.sponsor-form button:hover {
+  background-color: #005bb5;
+}

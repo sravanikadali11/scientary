@@ -1,0 +1,163 @@
+/* .speakers-container {
+  padding: 20px;
+  background-color: #f8f9fa;
+  margin-left: 300px;
+  margin-top: 50px;
+}
+
+.add-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+.add-btn:hover {
+  background-color: #0056b3;
+}
+
+.add-form {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.form-group input {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.save-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.save-btn:hover {
+  background-color: #218838;
+}
+ */
+
+
+.speakers-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  margin-top: 20px;
+  margin-left: 300px;
+}
+
+.add-btn {
+  background-color: #4cafef;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.speaker-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.speaker-form input,
+.speaker-form select,
+.speaker-form button {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+.speaker-form button {
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.speakers-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.speakers-table th,
+.speakers-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.speakers-table th {
+  background-color: #f4f4f4;
+}
+
+
+
+
+/* form styling */
+.speaker-form {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.speaker-form input,
+.speaker-form select {
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.speaker-form input:focus,
+.speaker-form select:focus {
+  border-color: #0070f3;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 112, 243, 0.5);
+}
+
+.speaker-form input[type="file"] {
+  padding: 5px 0;
+}
+
+.speaker-form button {
+  padding: 12px;
+  background-color: #0070f3;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.speaker-form button:hover {
+  background-color: #005bb5;
+}
