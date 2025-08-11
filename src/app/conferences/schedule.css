@@ -1,0 +1,67 @@
+/* schedule.css
+
+/* ===== PAGE CONTAINER ===== */
+ .schedule-page {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  
+  margin-top: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h2 {
+  color: #333;
+}
+
+.icons .icon {
+  font-size: 1.5rem;
+  margin-left: 10px;
+  cursor: pointer;
+  color: #555;
+}
+
+.month-buttons {
+  margin: 20px 0;
+}
+
+.month-btn {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  background-color: #eee;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.month-btn:hover {
+  background-color: #ccc;
+}
+
+.month-btn.active {
+  background-color: #0070f3;
+  color: white;
+}
+
+.conference-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.conference-table th, .conference-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.actions .view { color: green; cursor: pointer; margin-right: 10px; }
+.actions .edit { color: orange; cursor: pointer; margin-right: 10px; }
+.actions .delete { color: red; cursor: pointer; } 
+
+
+
